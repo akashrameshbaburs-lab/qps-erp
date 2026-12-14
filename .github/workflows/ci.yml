@@ -20,6 +20,6 @@ jobs:
       - name: Test
         env:
           APP_ENV: test
-          SECRET_KEY: ci-secret-key-1234567890-32bytes!!
-          DATABASE_URL: sqlite+pysqlite:///:memory:
+          SECRET_KEY: "ci-secret-key-1234567890-32bytes!!"
+          DATABASE_URL: "sqlite+pysqlite:///:memory:"
         run: pytest -q
