@@ -20,9 +20,9 @@ def run():
             return
         # users
         users = [
-            User(email="admin@qps.local", full_name="Admin User", password_hash=hash_password("Admin@12345"), role="ADMIN"),
-            User(email="manager@qps.local", full_name="Manager User", password_hash=hash_password("Manager@12345"), role="MANAGER"),
-            User(email="clerk@qps.local", full_name="Clerk User", password_hash=hash_password("Clerk@12345"), role="CLERK"),
+            User(email="admin@qps.example.com", full_name="Admin User", password_hash=hash_password("Admin@12345"), role="ADMIN"),
+            User(email="manager@qps.example.com", full_name="Manager User", password_hash=hash_password("Manager@12345"), role="MANAGER"),
+            User(email="clerk@qps.example.com", full_name="Clerk User", password_hash=hash_password("Clerk@12345"), role="CLERK"),
         ]
         db.add_all(users); db.flush()
 

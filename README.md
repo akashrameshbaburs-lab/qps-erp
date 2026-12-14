@@ -60,6 +60,6 @@ pytest -q
 - Alembic configured for migrations (`alembic/`); models are the source of truth.
 
 ## Demo credentials (seed)
-- admin@qps.local / Admin@12345
-- manager@qps.local / Manager@12345
-- clerk@qps.local / Clerk@12345
+- admin@qps.example.com / Admin@12345
+- manager@qps.example.com / Manager@12345
+- clerk@qps.example.com / Clerk@12345
